@@ -1,0 +1,4 @@
+countryIso3,indicatorCode,year,value,unit,status,sourceId,note
+THA,SH.STA.DIAB.ZS,2022,9.9,%,SYNTHETIC,ev-synthetic,E2E fixture row (synthetic)
+MYS,SH.STA.DIAB.ZS,2022,10.1,%,SYNTHETIC,ev-synthetic,E2E fixture row (synthetic)
+XX,SH.STA.DIAB.ZS,2022,1,%,SYNTHETIC,ev-synthetic,invalid ISO3 – must be rejected
